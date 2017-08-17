@@ -1,5 +1,5 @@
 # User Server Events
-This page describes the events avliable for the user model.
+This page describes the server events available for the user model.
 
 # Table of contents
 - [user.get](#userget)
