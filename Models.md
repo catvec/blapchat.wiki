@@ -4,6 +4,7 @@ Models defined for use in the BlapChat platform:
 - [[User|Model User]]
 - [[Auth Token|Model Auth Token]]
 - [[Picture|Model Picture]]
+- [[User Picture Share|Model User Picture Share]]
 
 # Storage
 The server will store data in a PostgreSQL database.
