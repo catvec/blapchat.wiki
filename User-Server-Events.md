@@ -3,6 +3,7 @@ This page describes the server events available for the user model.
 
 # Table of contents
 - [user.get](#userget)
+- [user.create](#usercreate)
 - [user.update](#userupdate)
 - [user.delete](#userdelete)
 
