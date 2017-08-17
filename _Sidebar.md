@@ -13,8 +13,6 @@
             - [[User|User Server Events]]
             - [[Auth Token|Auth Token Server Events]]
             - [[Picture|Picture Server Events]]
-            - [[User Picture Share|User Picture Share Server Events]]
             - [[Direct Message|Direct Message Server Events]]
         - [[App Events]]
-            - [[User Picture Share|User Picture Share App Events]]
             - [[Direct Message|Direct Message App Events]]
