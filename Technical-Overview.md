@@ -13,6 +13,9 @@ The server, written in Go, will manage and store these data models. The Android 
 The server will also send events to the app to notify it of things such as a new message or picture.
 
 # Event System
-Firebase Cloud Messaging (FCM) will be used to send and receive messages between server and app. FCM allows for arbitrary Json data to be sent in messages. This feature will be used to encode the name of the event being send, and any necessary data.  
+The concept of an event system is an abstract concept built on top of existing transport mechanisms. Each event is identified by a resource and action data field. The server and app both receive different events. 
 
-Each event is specified by a resource and an action. The server and app subscribe to different events.
+Two transport mechanisms will be used: Firebase Cloud Messaging (FCM) and HTTP.
+
+- The server can receive events from the app via FCM or HTTP. But can only send events to the app via FCM.
+- The app can only receive events via FCM, and can send events to the server via both FCM and HTTP.
