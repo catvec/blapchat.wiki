@@ -19,3 +19,33 @@ Get user data.
 
 #### Response
 - user (User): User found by lookup
+
+## POST
+Create new user.
+
+#### Request
+- username (String): New username
+- password (String): New password
+
+#### Response
+- user (User): New user object stored in database
+- auth_token (String): Auth Token for new user
+
+## PUT / PATCH
+Update user.
+
+#### Request
+- username (String): New username
+- password (String): New password
+
+#### Response
+- user (User): Updated user
+
+## DELETE
+Delete user.
+
+#### Request
+- user_id (Integer): Id of user to delete
+
+#### Response
+- errors (Object): Empty errors array to signify success
