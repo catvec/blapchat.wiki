@@ -16,7 +16,7 @@ Get picture data.
 
 # picture.create
 **[HTTP Only]**  
-*Note: This action can not be carried out via the Event Bus because it involves uploading a file. Instead it must be called via the HTTP API.*  
+*Note: This action can not be carried out via FCM because it involves uploading a file. Instead it must be called via the HTTP API.*  
 
 Create new picture.
 
