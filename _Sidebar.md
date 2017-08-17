@@ -7,6 +7,7 @@
         - [[Picture|Model Picture]]
         - [[User Picture Share|Model User Picture Share]]
     - [[Events]]
+        - [[Event Flow]]
         - [[Server Events]]
             - [[User|User Server Events]]
             - [[Auth Token|Auth Token Server Events]]
