@@ -1,4 +1,4 @@
 - [[Home]]
 - [[Features]]
 - [[Technical|Technical Overview]]
-    - [[Resources]]
+    - [[Models]]
