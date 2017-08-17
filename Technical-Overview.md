@@ -13,7 +13,7 @@ The server, written in Go, will manage and store these data models. The Android 
 The server will also send events to the app to notify it of things such as a new message or picture.
 
 # Event System
-The concept of an event system is an abstract concept built on top of existing transport mechanisms. Each event is identified by a resource and action data field. The server and app both receive different events. 
+The concept of an event system is an abstract concept built on top of existing transport mechanisms. An event is a message with 2 specific data fields: `resource` and `action`. The event system is not symmetric, meaning the server and app can not receive the same events. Instead both receive and send different events to each other. 
 
 Two transport mechanisms will be used: Firebase Cloud Messaging (FCM) and HTTP.
 
