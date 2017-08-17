@@ -23,6 +23,7 @@ Create new picture.
 #### Request
 - data (String): Image data to upload
 - text (String): Text image contains
+- share_user_ids ([]Integer): Ids of user which picture owner would like to share picture with
 
 #### Response
 - picture (Picture): Picture data uploaded and save in db
