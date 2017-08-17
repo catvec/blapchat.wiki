@@ -1,5 +1,5 @@
 # Server Events
-The following events are available for the specified resources: 
+The server can receive events for the following resources: 
 
 - [[User|User Server Events]]
 - [[Auth Token|Auth Token Server Events]]
