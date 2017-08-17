@@ -13,7 +13,7 @@ An event has a `resource` and `action` field, along with request data. The resou
 When referring to events the `resource` `action` field combination is frequently written in the form: `resource.action` for brevity.
 
 # Server And App Differences
-The server and app systems both receive and send different events. 
+The server and app systems both receive and send different events to each other. 
 
 #### Server
 The server can receive most events from either of the FCM or HTTP transports. However FCM is preferred for server to / from app communication. As it is more battery efficient for app devices.
