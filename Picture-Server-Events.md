@@ -24,8 +24,8 @@ Create new picture.
 - data (String): Image data to upload
 - text (String): Text image contains
 - share_user_ids ([]Integer): Ids of user which picture owner would like to share picture with
-    - Will invoke the `user_picture_share.create` event for each id in this array and return as a batch result
+    - Will invoke the `direct_message.create` event for each id in this array and return as a batch result
 
 #### Response
 - picture (Picture): Picture data uploaded and save in db
-- user_picture_shares ([]UserPictureShare): Batch results of `user_picture_share.create` event invocations from share_user_ids field
+- direct_messages ([]DirectMessage): Batch results of `direct_message.create` event invocations from share_user_ids field
