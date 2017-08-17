@@ -1,6 +1,6 @@
 # Server Events
 The following events are available for the specified resources: 
 
-- [[User|Server Events User]]
-- [[Auth Token|Server Events Auth Token]]
-- [[Picture|Server Events Picture]]
+- [[User|User Server Events]]
+- [[Auth Token|Auth Token Server Events]]
+- [[Picture|Picture Server Events]]
