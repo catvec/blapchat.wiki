@@ -3,7 +3,7 @@
 - [[Technical|Technical Overview]]
     - [[Models]]
         - [[User|Model User]]
-        - [[Auth Token|Model Auth Token]]
+        - [[(Pseudo) Auth Token|Model Auth Token]]
         - [[Picture|Model Picture]]
         - [[User Picture Share|Model User Picture Share]]
     - [[Server Events]]
