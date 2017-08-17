@@ -15,6 +15,8 @@ The usage of the BlapChat platform is powered by a list of Event Flows that occu
     - This flow provides new and current users with a valid JWT auth token for their account
 - [Send Picture](#send-picture)
      - When a user takes and shares a picture with their friends
+- [Receive Picture](#receive-picture)
+     - When a user receives a picture shared with them by a friend
 
 # Authentication
 Provides users with credentials which the server can use to identify clients. 
@@ -70,4 +72,21 @@ Owner Sends Picture
 Friends View Picture
 =====================
  user_picture_share.viewed      <-      user_picture_share=UserPictureShare
+```
+
+# Receive Picture
+When a user receives a picture shared with them from one of their friends.
+
+## Events
+```
+| App |                                 | Server |
+ -----                                   --------
+Receive Picture From Friend
+============================
+ user_picture_share.new_share     <-     picture=Picture
+                                         user_picture_share
+View Friends Picture
+=====================
+ user_picture_share_id=?          ->     user_picture_share.view
+ view_at=?
 ```
