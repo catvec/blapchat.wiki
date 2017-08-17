@@ -71,7 +71,7 @@ Owner Sends Picture
                                         user_picture_shares=[]UserPictureShare
 Friends View Picture
 =====================
- user_picture_share.viewed      <-      user_picture_share=UserPictureShare
+ direct_message.viewed          <-      direct_message=DirectMessage
 ```
 
 # Receive Picture
@@ -83,10 +83,10 @@ When a user receives a picture shared with them from one of their friends.
  -----                                   --------
 Receive Picture From Friend
 ============================
- user_picture_share.new_share     <-     picture=Picture
-                                         user_picture_share
+ direct_message.new_share         <-     picture=Picture
+                                         direct_message=DirectMessage
 View Friends Picture
 =====================
- user_picture_share_id=?          ->     user_picture_share.view
+ direct_message_id=?          ->         direct_message.view
  view_at=?
 ```
