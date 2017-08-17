@@ -6,3 +6,6 @@
         - [[Auth Token|Model Auth Token]]
         - [[Picture|Model Picture]]
     - [[Server Events]]
+        - [[User|User Server Events]]
+        - [[Auth Token|Auth Token Server Events]]
+        - [[Picture|Picture Server Events]]
