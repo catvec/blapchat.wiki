@@ -2,4 +2,4 @@
 - [[Features]]
 - [[Technical|Technical Overview]]
     - [[Events]]
-        - [[Server Resources]]
+    - [[Resources]]
