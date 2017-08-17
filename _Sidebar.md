@@ -1,3 +1,3 @@
 - [[Home]]
 - [[Features]]
-- [[Technical Overview|Technical]]
+- [[Technical|Technical Overview]]
