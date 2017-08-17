@@ -5,7 +5,6 @@
         - [[User|Model User]]
         - [[(Pseudo) Auth Token|Model Auth Token]]
         - [[Picture|Model Picture]]
-        - [[User Picture Share|Model User Picture Share]]
         - [[Direct Message|Model Direct Message]]
     - [[Events]]
         - [[Event Flow]]
