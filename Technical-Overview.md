@@ -17,7 +17,7 @@ Displays and modifies data. Sends and receives events to / from the server. Andr
 These two systems communicate with events.
 
 #### Events
-A message system with a specific API actions. Specified by a resource and action data field.  
+A message system with a specific API actions. Specified by a resource and action data fields.  
 
 The server and app communicate via Firebase Cloud Messaging (FCM) and HTTP. 
 
