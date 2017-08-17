@@ -2,21 +2,17 @@
 This page briefly describes the important concepts necessary to understand the BlapChat platform design.
 
 # Table Of Contents
-- [The Platform](#the-platform)
-- [Event Bus](#event-bus)
-- [Server Design](#server-design)
+- [Design](#design)
+- [Event System](#event-system)
 
-# The Platform
-The BlapChat platform is provided by a server and app system. The server will be written in Go. The app will only support Android.  
+# Design
+The BlapChat platform is provided by a server and an app. Several data models provide a state. An event system allows these 2 components to communicate.
 
-The server and app will communicate over a stateless message system.
+The server, written in Go, will manage and store these data models. The Android app will send events to retrieve, create, and modify data models to the server.
 
-# Event Bus
-Firebase Cloud Messaging (FCM) will be used as an event bus. The server and app will both have a unique set of events they can send and receive.
+The server will also send events to the app to notify it of things such as a new message or picture.
 
-Events will have an action and a resource. The server and app will send and receive specific events to operate the platform.
+# Event System
+Firebase Cloud Messaging (FCM) will be used to send and receive messages between server and app. FCM allows for arbitrary Json data to be sent in messages. This feature will be used to encode the name of the event being send, and any necessary data.  
 
-# Server Design
-The server will provide an API which drives the core functionality of the BlapChat platform. It will manage pictures uploaded by users, and who has access to them. It will also provide additional features, such as chat.
-
-Json Web Tokens (JWTs) will be used for stateless authentication along with PostgreSQL.
+Each event is specified by a resource and an action. The server and app subscribe to different events.
