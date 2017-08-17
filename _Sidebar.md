@@ -1,5 +1,4 @@
 - [[Home]]
 - [[Features]]
 - [[Technical|Technical Overview]]
-    - [[Events]]
     - [[Resources]]
