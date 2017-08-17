@@ -68,7 +68,7 @@ Owner Sends Picture
  text=?
  share_user_ids=?
                                 <-      picture=Picture
-                                        user_picture_shares=[]UserPictureShare
+                                        direct_messages=[]DirectMessage
 Friends View Picture
 =====================
  direct_message.viewed          <-      direct_message=DirectMessage
