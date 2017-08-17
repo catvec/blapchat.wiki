@@ -3,6 +3,7 @@ Record marking a user sharing a picture with another user
 
 ## Data
 - id (Integer): Unique integer id
+- picture_id (Integer): Id of picture
 - picture_owner_user_id (Integer): Id of picture owner
 - picture_viewer_user_id (Integer): Id of user who can view picture
 - length (Integer): How long user can view picture
