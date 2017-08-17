@@ -13,3 +13,5 @@
             - [[Auth Token|Auth Token Server Events]]
             - [[Picture|Picture Server Events]]
             - [[User Picture Share|User Picture Share Server Events]]
+        - [[App Events]]
+            - [[User Picture Share|User Picture Share App Events]]
