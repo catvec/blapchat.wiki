@@ -6,7 +6,7 @@ This page describes the server events available for the user model.
 - [user.update](#userupdate)
 - [user.delete](#userdelete)
 
-## user.get
+# user.get
 Get user data.
 
 #### Request
@@ -18,7 +18,7 @@ Get user data.
 #### Response
 - user (User): User found by lookup
 
-## user.create
+# user.create
 Create new user.
 
 #### Request
@@ -29,7 +29,7 @@ Create new user.
 - user (User): New user object stored in database
 - auth_token (String): Auth Token for new user
 
-## user.update
+# user.update
 Update user.
 
 #### Request
@@ -41,7 +41,7 @@ One or both of the following must be included:
 #### Response
 - user (User): Updated user
 
-## user.delete
+# user.delete
 Delete user.
 
 #### Request
