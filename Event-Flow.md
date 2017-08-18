@@ -5,7 +5,8 @@ Events are sent to and from the server and app in a specific pattern. Many relat
 - [Overview](#overview)
 - [Authentication](#authentication)
 - [Send Picture](#send-picture)
-- [Receive Picture](#receive-picture)
+- [Send Direct Message](#send-direct-message)
+- [Receive Direct Message](#receive-picture)
 
 # Overview
 The usage of the BlapChat platform is powered by a list of Event Flows that occur between the server and app. These event flows occur when a user attempts to complete a action offered by the app. 
@@ -15,8 +16,8 @@ The usage of the BlapChat platform is powered by a list of Event Flows that occu
     - This flow provides new and current users with a valid JWT auth token for their account
 - [Send Picture](#send-picture)
      - When a user takes and shares a picture with their friends
-- [Receive Picture](#receive-picture)
-     - When a user receives a picture shared with them by a friend
+- [Receive Direct Message](#receive-direct-message)
+     - When a user receives a direct message sent to them by a friend
 
 # Authentication
 Provides users with credentials which the server can use to identify clients. 
