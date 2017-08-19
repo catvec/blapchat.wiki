@@ -8,4 +8,3 @@ Image which platform allows users to view.
 - b2_file_id (String): Id of bz2 image
 - b2_file_name (String): Name of bz2 file
 - b2_file_url (String): Url of bz2 file
-- text (String): Text which picture contains
