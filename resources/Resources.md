@@ -5,6 +5,10 @@
     - [Caching](#caching)
 - [Defined Resource](#defined-resources)
 - [Action Behavior](#action-behavior)
+    - [Create](#create)
+    - [Get](#get)
+    - [Update](#update)
+    - [Delete](#delete)
 
 # Resources
 A resource is an abstract concept made up by the BlapChat API. There are many
@@ -58,11 +62,27 @@ version of the resource is provided.
 Certain actions require certain ETag caching related values. Without these
 values the API with not respond successfully.
 
-#### Create
+#### Caching - Create
 The create action requires no caching related values.
 
-#### Get
-The get action requires a "If None Match"
+#### Caching - Get
+The get action requires a "If None Match" field.
+
+For XMPP communication this value will be passed in the payload data via the key
+`if_none_match`.
+
+For HTTP communication this value will be passed in the `If-None-Match` header.
+
+#### Caching - Update
+The update action requires a "If Match" field.
+
+For XMPP communication this value will be passed in the payload data via the key
+`if_match`.
+
+For HTTP communication this value will be passed in the `If-Match` header.
+
+#### Caching - Delete
+The delete action requires no caching related values.
 
 # Defined Resources
 The BlapChat API provides the following resources:
@@ -110,3 +130,15 @@ data.
 Additionally a field named `data` must be provided. Which should contain the new
 field values for the specified resource. Only the fields one wishes to set are
 required.
+
+## Delete
+The delete action should delete the specified resource.
+
+#### Id field
+If the payload contains an `id` field, the action will delete the resource with
+that id.
+
+#### Field filtering
+Certain resources may also allow other fields to be provided to designate which
+resources to delete. These fields other than `id` are usually designed to delete
+multiple of the same resource type. Based on a common factor.
