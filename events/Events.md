@@ -1,3 +1,33 @@
+# Table Of Contents
+- [Events](#events)
+
+# Events
+Events are the base of how the app and server communicate. They are used
+to invoke resource actions.
+
+Events have a target and a payload. Both the server and app can send and
+receive events.
+
+## Target
+The target portion of an event specifies the type of an event, and its
+purpose.
+
+Event targets are interpreted with the sender and receiver in mind. The
+same target sent from server to client has a different meaning if sent from
+client to server.
+
+A target contains 2 pieces of data: a resource, and an action. Which specify the
+action to invoke on a resource.
+
+The receiver will inspect the target and determine if the specified resource
+implements the requested action. If it does then the event will be passed to
+the correct event handler. The return value of this event handler will then be
+sent as a response to the original event.
+
+## Payload
+
+
+#####
 # Events
 This page describes the event system used for server <-> app communication.
 
