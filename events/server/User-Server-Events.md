@@ -1,13 +1,30 @@
 # User Server Events
-This page describes the server events available for the user model.
+The user resource implements the create, get, update, and delete actions.
 
 # Table of contents
-- [user.get](#userget)
-- [user.create](#usercreate)
-- [user.update](#userupdate)
-- [user.delete](#userdelete)
+- [Create](#create)
+- [Get](#get)
+- [Update](#update)
+- [Delete](#delete)
 
-# user.get
+# Create
+Create will instantiate a new user resource.
+
+## Request
+#### Data
+All fields from the [[User data schema|Resource-User#data]] must be provided in
+the event data payload.
+
+With the exception of the `password_hash` field. Instead the raw password should
+be provided in the `password_raw` field of the payload.
+
+Because the new user password will be sent over plain text, this endpoint will
+only work over an encrypted connection.
+
+## Response
+
+
+# Get
 Get user data.
 
 #### Request

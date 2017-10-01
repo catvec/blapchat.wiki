@@ -1,7 +1,11 @@
-# User
-User object.
+# Table Of Contents
+- [User](#user)
+- [Data](#data)
 
-## Data
+# User
+User resource.
+
+# Data
 - id (Integer): Unique integer id
 - first_name (String)
 - last_name (String)
