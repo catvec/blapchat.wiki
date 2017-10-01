@@ -1,7 +1,7 @@
 - [[Home]]
 - [[Features]]
 
-## [[Technical|Technical Overview]]
+## Technical
 - [[Errors]]
 - [[Making Requests]]
 - [[Resources]]
@@ -9,6 +9,7 @@
     - [[(Pseudo) Auth Token|Resource Auth Token]]
     - [[Picture|Resource Picture]]
     - [[Direct Message|Resource Direct Message]]
+- [[Uniform Resource Identifiers]]
 - [[Events]]
     - [[Actions]]
     - [[Event Flow]]
@@ -19,4 +20,3 @@
         - [[Direct Message|Direct Message Server Events]]
     - [[App Events]]
         - [[Direct Message|Direct Message App Events]]
-- [[Uniform Resource Identifiers]]

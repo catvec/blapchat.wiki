@@ -1,3 +1,5 @@
+# Page going away
+
 # Technical Overview
 This page briefly describes the important concepts necessary to understand the BlapChat platform design.
 
