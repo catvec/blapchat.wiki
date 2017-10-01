@@ -14,6 +14,9 @@ Delete.
 This specific verbage is a modified version of CRUD (Create Retrieve Update
 Delete), meant to be more consistent with HTTP verbs.
 
+Resources provide actions by implementing the Go interfaces: Creator, Getter,
+Updater, and Deleter. See the
+
 # Action Behavior
 There are 4 allowed actions: create, get, update, delete. Each of these actions
 has a defined behavior. Which is consistent independent of the resource that

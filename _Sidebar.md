@@ -4,7 +4,7 @@
 - [[Features]]
 - [[Making Requests]]
 
-## Technical
+## Technical Guide
 - [[Errors]]
 - [[Resources]]
     - [[User|Resource User]]
@@ -22,3 +22,7 @@
         - [[Direct Message|Direct Message Server Events]]
     - [[App Events]]
         - [[Direct Message|Direct Message App Events]]
+
+## Implementation Details
+- Server
+    - [[Structure|Server Implementation Structure]]

@@ -10,7 +10,7 @@ A resource is an abstract concept made up by the BlapChat API. There are many
 different resource types (ex., user, picture, ect...). Each type has a data
 schema. And provides a set of actions.
 
-A resource is defined by its struct and the interfaces implements.
+A resource is defined by its struct and the interfaces it implements.
 
 ## Data Schema
 A resource's data schema is defined by its Golang struct's format. It defines the
@@ -30,12 +30,10 @@ communicate to the client(ex., User.PasswordHash). In these cases the `json:"-"`
 tag should be added to the struct field. To mark it as private.
 
 ## Actions
-Resources provide actions which API clients can call. There are 4 valid actions:
+Resources provide actions which API clients can invoke. There are 4 valid actions:
 create, get, update, delete. See the [[Actions]] page for more information.
 
-Resources don't have to provide all or any of these actions. Resources provide
-actions by implementing the Go interfaces: Creator, Getter, Updater, and
-Deleter.
+Resources don't have to provide all or any of these actions.
 
 ## Caching
 The BlapChat platform implements [ETag caching](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/ETag).
