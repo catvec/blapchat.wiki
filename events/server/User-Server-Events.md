@@ -22,7 +22,10 @@ Because the new user password will be sent over plain text, this endpoint will
 only work over an encrypted connection.
 
 ## Response
+#### Data
+The newly created user resource data will be returned in the `user` field.
 
+####
 
 # Get
 Get user data.

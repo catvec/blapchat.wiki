@@ -25,7 +25,8 @@ to call on a resource:
 - Target API version
 
 The action field designates which action to invoke. And the resource field
-designates which resource to invoke the action on.
+designates which resource to invoke the action on. For more information on
+actions see the [[Actions]] page.
 
 The version field specifies the API version to contact. This should be a
 [semantic version](http://semver.org/). If no version is provided, the most

@@ -4,11 +4,6 @@
     - [Actions](#actions)
     - [Caching](#caching)
 - [Defined Resource](#defined-resources)
-- [Action Behavior](#action-behavior)
-    - [Create](#create)
-    - [Get](#get)
-    - [Update](#update)
-    - [Delete](#delete)
 
 # Resources
 A resource is an abstract concept made up by the BlapChat API. There are many
