@@ -1,9 +1,11 @@
 - [[Home]]
+
+## User Guide
 - [[Features]]
+- [[Making Requests]]
 
 ## Technical
 - [[Errors]]
-- [[Making Requests]]
 - [[Resources]]
     - [[User|Resource User]]
     - [[(Pseudo) Auth Token|Resource Auth Token]]
