@@ -50,14 +50,24 @@ receive messages from your project. I actively encourage anyone who is making
 something which uses the BlapChat platform to do this. As FCM provides more
 battery efficient communication on mobile devices.
 
-If you want to use the XMPP communication method you have to pretend to be a FCM
-server in sense. Requests must follow [the format of those sent by FCM to the
+If you want to use the XMPP communication method without FCM you have to pretend
+to be a FCM server. Requests must follow [the format of those sent by FCM to the
 BlapChat servers](https://firebase.google.com/docs/cloud-messaging/receive-upstream).
 
 ### Message Format
 Regular `<message>` stanzas are used to pass data. These stanzas contain a
 `<gcm>` stanza (with the property `xmlns="google:mobile:data"`). Inside this
-gcm stanza a JSON body is expected.
+gcm stanza a JSON body is expected:
+
+```xml
+<message id="">
+  <gcm xmlns="google:mobile:data">
+  {
+      ... JSON Content Here ...
+  }
+  </gcm>
+</message>
+```
 
 #### Client -> Server
 The following json fields are excepted in messages sent from the client to the
@@ -76,12 +86,12 @@ server:
 The server will then respond with an acknowledgment message containing the
 following Json fields:
 
-- to (string): Id provided in from field in original message
-- message_id (string): Id of message acknowledgment is for
+- to (string): Id provided in `from` field in original message
+- message_id (string): Id of message which sent acknowledgment is for
 - message_type (string): "ack" for acknowledgment messages, "nack" for not
                          acknowledged (Only if a large internal error occurs)
 
-If not ack message is received in 2 seconds you are allowed to retry your
+If no ack message is received in 2 seconds you are allowed to retry your
 request with the same message id.
 
 #### Server -> Client
