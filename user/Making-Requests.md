@@ -4,12 +4,11 @@
     - [XMPP](#xmpp)
 
 # Making Requests
-There are several ways of making requests to the BlapChat platform. As a you are
-reading this documentation you are most likely not a unix server.
+There are several ways of making requests to the BlapChat platform.
 
-So you can only make requests as the client to the server. There are two
-transports available which you can use to contact the BlapChat platform: HTTP
-and XMPP.
+As an external entity you must make requests as a client to the server. There
+are two transports available which you can use to contact the BlapChat platform
+server: HTTP and XMPP.
 
 ## HTTP
 Contacting the BlapChat platform via HTTP is just like using any other RESTful
