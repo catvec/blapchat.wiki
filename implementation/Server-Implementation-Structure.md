@@ -18,9 +18,12 @@ The server component of the BlapChat platform follows this system design:
 |          |                     |          |
 |          |_____________________|          |
 |                     |                     |
+|             --------|--------             |
+|            | Transporters... |||          |
+|             --------|--------             |
 |                     |                     |
-|                     ^                     |
-|            via Transporter iface          |
+|           Transporter.Transport()         |
+|                     |                     |
 |                     v                     |
 |                     |                     |
  ---------------------|---------------------
@@ -58,3 +61,6 @@ The server component of the BlapChat platform follows this system design:
 |                 ------------              |
  -------------------------------------------
 ```
+
+Resource's will optionally implement the: Creator, Getter, Updater, and Deleter
+interfaces.
